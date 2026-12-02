@@ -1,0 +1,1 @@
+export default function Footer({t}){return <footer>NEXT QR BARCODE · {t('Free professional tools','Herramientas profesionales gratuitas')} · <a href="https://www.nextversa.com/">Powered by NEXTVERSA</a></footer>}
